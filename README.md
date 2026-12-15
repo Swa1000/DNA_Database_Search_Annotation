@@ -37,7 +37,7 @@ To search a DNA sequence against a public nucleotide database, identify similar 
 - `query_sequence.fasta` – Input DNA sequence.
 - `blast_results.xml` – BLAST search results.
 - `annotation_table.csv` – Annotation of the top five sequence matches.
-- `BLAST_Analysis.xlsx` – Raw BLAST data and annotation table.
+- `BHX1231EF014-Alignment-HitTable.csv` – Raw BLAST data and annotation table.
 
 ## Conclusion
 The project demonstrates how bioinformatics tools can be used to retrieve DNA sequences, perform similarity searches, and interpret sequence alignment results. It provides practical experience in sequence analysis, database searching, and biological annotation.
